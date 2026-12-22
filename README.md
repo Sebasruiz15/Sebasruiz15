@@ -1,25 +1,34 @@
-👋 Hola, soy @Sebasruiz15
-🚀 Desarrollador apasionado por la creación de aplicaciones web dinámicas y robustas.
+# Hola, soy Sebastián Ruiz Loaiza 👋
 
-🌟 Intereses:
-Desarrollo frontend (HTML, CSS, JavaScript)
-Backend con PHP y bases de datos SQL
-Optimización de rendimiento y buenas prácticas de desarrollo
+**Desarrollador de software JavaScript · Más de 11 años en telecomunicaciones · Desarrollo asistido por IA**
 
-📚 Actualmente estoy aprendiendo:
-Mejores prácticas en JavaScript moderno (ES6+)
-Frameworks frontend como React y Vue.js
-Integración de bases de datos SQL con PHP
+Construyo software que resuelve procesos reales de negocio, en especial para proveedores de internet y televisión (ISPs) y pymes de Colombia. Antes de programar entiendo el proceso. Uso la IA como herramienta de ingeniería para analizar requerimientos, prototipar y depurar, y reviso y pruebo todo antes de integrarlo.
 
-🤝 Me encantaría colaborar en:
-Proyectos de desarrollo web full-stack
-Implementación de soluciones backend con PHP y SQL
-Mejorar la experiencia de usuario en aplicaciones web
+📍 El Carmen de Viboral, Antioquia, Colombia
 
-📩 ¿Cómo contactarme?
-Telefono:3196268341
-Correo electrónico: sebasruizloaiza@gmail.com
-LinkedIn: www.linkedin.com/in/sebastian-ruiz-loaiza
+## 🛠 Tecnologías
 
-🎉 Dato curioso: Siempre estoy experimentando con nuevas funcionalidades en JavaScript y me encanta compartir mis proyectos en GitHub.
+- **Frontend:** JavaScript · TypeScript · HTML · CSS · Tailwind CSS · React · Vite · Angular
+- **Backend:** Node.js · Express · APIs REST
+- **DevOps:** Git · Docker · Docker Compose · GitHub Actions · Vercel
 
+## 🚀 Proyectos destacados
+
+| Proyecto | Descripción | Tecnologías |
+|---|---|---|
+| [app-nomina](https://github.com/Sebasruiz15/app-nomina) | Aplicación de nómina *(en desarrollo)* | TypeScript · Monorepo · GitHub Actions |
+| [gesco](https://github.com/Sebasruiz15/gesco) | Sitio web de GESCO Consultorías con API de formulario de contacto · [ver sitio](https://gesco-sigma.vercel.app) | React · Vite · Node.js · Express · Docker |
+| [viboralangular](https://github.com/Sebasruiz15/viboralangular) | Sitio web de Viboral Televisión | Angular · TypeScript |
+| [cv-sebastian](https://github.com/Sebasruiz15/cv-sebastian) | Portafolio personal · [ver sitio](https://cv-sebastian-mu.vercel.app) | JavaScript |
+
+## 💼 En Viboral Telecomunicaciones
+
+- Encuesta de satisfacción del servicio con dashboard de análisis por cliente y por técnico
+- Portal de asociados
+- Sitio web corporativo
+
+## 📫 Contacto
+
+- LinkedIn: [sebastian-ruiz-loaiza](https://www.linkedin.com/in/sebastian-ruiz-loaiza)
+- Correo: sebasruizloaiza@gmail.com
+- Portafolio: [cv-sebastian-mu.vercel.app](https://cv-sebastian-mu.vercel.app)
