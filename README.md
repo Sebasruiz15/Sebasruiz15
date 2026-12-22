@@ -18,7 +18,7 @@ Construyo software que resuelve procesos reales de negocio, en especial para pro
 | Proyecto | Descripción | Tecnologías |
 |---|---|---|
 | [app-nomina](https://github.com/Sebasruiz15/app-nomina) | Aplicación de nómina *(en desarrollo)* | TypeScript · NestJS · Prisma · PostgreSQL · GitHub Actions |
-| [gesco](https://github.com/Sebasruiz15/gesco) | Sitio web de GESCO Consultorías con API de formulario de contacto · [ver sitio](https://gesco-sigma.vercel.app) | React · Vite · Node.js · Express · Docker |
+| [gesco](https://github.com/Sebasruiz15/gesco) | Sitio web de GESCO Consultorías con API de formulario de contacto · [ver sitio](https://gescocol.com) | React · Vite · Node.js · Express · Docker |
 | [cv-sebastian](https://github.com/Sebasruiz15/cv-sebastian) | Portafolio personal · [ver sitio](https://cv-sebastian-mu.vercel.app) | JavaScript |
 
 ## 💼 En Viboral Telecomunicaciones
