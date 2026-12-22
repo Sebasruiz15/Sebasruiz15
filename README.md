@@ -9,14 +9,15 @@ Construyo software que resuelve procesos reales de negocio, en especial para pro
 ## 🛠 Tecnologías
 
 - **Frontend:** JavaScript · TypeScript · HTML · CSS · Tailwind CSS · React · Vite · Angular
-- **Backend:** Node.js · Express · APIs REST
+- **Backend:** Node.js · Express · NestJS · APIs REST
+- **Bases de datos:** PostgreSQL · Prisma
 - **DevOps:** Git · Docker · Docker Compose · GitHub Actions · Vercel
 
 ## 🚀 Proyectos destacados
 
 | Proyecto | Descripción | Tecnologías |
 |---|---|---|
-| [app-nomina](https://github.com/Sebasruiz15/app-nomina) | Aplicación de nómina *(en desarrollo)* | TypeScript · Monorepo · GitHub Actions |
+| [app-nomina](https://github.com/Sebasruiz15/app-nomina) | Aplicación de nómina *(en desarrollo)* | TypeScript · NestJS · Prisma · PostgreSQL · GitHub Actions |
 | [gesco](https://github.com/Sebasruiz15/gesco) | Sitio web de GESCO Consultorías con API de formulario de contacto · [ver sitio](https://gesco-sigma.vercel.app) | React · Vite · Node.js · Express · Docker |
 | [viboralangular](https://github.com/Sebasruiz15/viboralangular) | Sitio web de Viboral Televisión | Angular · TypeScript |
 | [cv-sebastian](https://github.com/Sebasruiz15/cv-sebastian) | Portafolio personal · [ver sitio](https://cv-sebastian-mu.vercel.app) | JavaScript |
